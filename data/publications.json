@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "checked_date": "2026-11-14",
-  "scope": "40 selected version-specific Zenodo records, not a complete historical inventory",
+  "scope": "45 selected version-specific Zenodo records, not a complete historical inventory",
   "records": [
     {
       "id": 23275603,
@@ -442,6 +442,61 @@
       "resource_type": "publication",
       "resource_subtype": "workingpaper",
       "group": "soe-rationale"
+    },
+    {
+      "id": 24295228,
+      "title": "Australia Public Systems: Problems and Fixes",
+      "doi": "10.5281/zenodo.24295228",
+      "concept_doi": "10.5281/zenodo.24295227",
+      "publication_date": "2026-11-17",
+      "version": "1.0",
+      "resource_type": "publication",
+      "resource_subtype": "preprint",
+      "group": "reports"
+    },
+    {
+      "id": 24431245,
+      "title": "New Zealand Public Systems: Problems and Fixes",
+      "doi": "10.5281/zenodo.24431245",
+      "concept_doi": "10.5281/zenodo.24431244",
+      "publication_date": "2026-11-22",
+      "version": "1.0",
+      "resource_type": "publication",
+      "resource_subtype": "preprint",
+      "group": "reports"
+    },
+    {
+      "id": 24451881,
+      "title": "Public Systems in Five English-Speaking Democracies: Shared Problems and How to Test Fixes",
+      "doi": "10.5281/zenodo.24451881",
+      "concept_doi": "10.5281/zenodo.24451880",
+      "publication_date": "2026-11-22",
+      "version": "1.0",
+      "resource_type": "publication",
+      "resource_subtype": "preprint",
+      "group": "reports"
+    },
+    {
+      "id": 24488601,
+      "title": "Ireland Public Systems: Problems and Fixes",
+      "doi": "10.5281/zenodo.24488601",
+      "concept_doi": "10.5281/zenodo.24488600",
+      "publication_date": "2026-11-23",
+      "version": "1.0",
+      "resource_type": "publication",
+      "resource_subtype": "preprint",
+      "group": "reports"
+    },
+    {
+      "id": 24655624,
+      "title": "Japan Public Systems: Problems and Fixes",
+      "doi": "10.5281/zenodo.24655624",
+      "concept_doi": "10.5281/zenodo.24655623",
+      "publication_date": "2026-11-29",
+      "version": "1.0",
+      "resource_type": "publication",
+      "resource_subtype": "preprint",
+      "group": "reports"
     }
   ]
 }
