@@ -497,6 +497,17 @@
       "resource_type": "publication",
       "resource_subtype": "preprint",
       "group": "reports"
+    },
+    {
+      "id": 24670729,
+      "title": "Germany Public Systems: Problems and Fixes",
+      "doi": "10.5281/zenodo.24670729",
+      "concept_doi": "10.5281/zenodo.24670728",
+      "publication_date": "2026-11-29",
+      "version": "1.0",
+      "resource_type": "publication",
+      "resource_subtype": "report",
+      "group": "reports"
     }
   ]
 }
