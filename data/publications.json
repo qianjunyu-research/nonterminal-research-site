@@ -455,12 +455,12 @@
       "group": "reports"
     },
     {
-      "id": 24431245,
+      "id": 24701723,
       "title": "New Zealand Public Systems: Problems and Fixes",
-      "doi": "10.5281/zenodo.24431245",
+      "doi": "10.5281/zenodo.24701723",
       "concept_doi": "10.5281/zenodo.24431244",
-      "publication_date": "2026-11-22",
-      "version": "1.0",
+      "publication_date": "2026-11-30",
+      "version": "1.1",
       "resource_type": "publication",
       "resource_subtype": "preprint",
       "group": "reports"
