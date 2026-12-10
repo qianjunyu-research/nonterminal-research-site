@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_date": "2026-11-14",
+  "checked_date": "2026-12-09",
   "scope": "45 selected version-specific Zenodo records, not a complete historical inventory",
   "records": [
     {
@@ -433,12 +433,23 @@
       "group": "independent"
     },
     {
-      "id": 24616290,
+      "id": 25028025,
       "title": "Why the System of Eternity Is Built This Way: A design-rationale account, from a challenge to 'perfect is impossible' to a system that can forget its founder",
-      "doi": "10.5281/zenodo.24616290",
+      "doi": "10.5281/zenodo.25028025",
       "concept_doi": "10.5281/zenodo.24576899",
-      "publication_date": "2026-11-27",
-      "version": "0.7",
+      "publication_date": "2026-12-09",
+      "version": "v6 (rationale 0.8.3)",
+      "resource_type": "publication",
+      "resource_subtype": "workingpaper",
+      "group": "soe-rationale"
+    },
+    {
+      "id": 25022368,
+      "title": "Removing the Sacrifice: A Solution Layer for the System of Eternity, with Abortion as the First Worked Entry",
+      "doi": "10.5281/zenodo.25022368",
+      "concept_doi": "10.5281/zenodo.25022367",
+      "publication_date": "2026-12-09",
+      "version": "0.3",
       "resource_type": "publication",
       "resource_subtype": "workingpaper",
       "group": "soe-rationale"
