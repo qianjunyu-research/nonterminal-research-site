@@ -257,12 +257,12 @@
       "group": "reports"
     },
     {
-      "id": 23444646,
+      "id": 24735052,
       "title": "The Limits of Sacred Authority: Non-Imposition, Designation, and the Accountability Gap in Distributed Mobilization",
-      "doi": "10.5281/zenodo.23444646",
+      "doi": "10.5281/zenodo.24735052",
       "concept_doi": "10.5281/zenodo.21567333",
-      "publication_date": "2026-10-18",
-      "version": "1.7",
+      "publication_date": "2026-12-01",
+      "version": "1.8",
       "resource_type": "publication",
       "resource_subtype": "workingpaper",
       "group": "independent"
@@ -400,12 +400,12 @@
       "group": "independent"
     },
     {
-      "id": 23606306,
-      "title": "A Reproducibility Benchmark for a CSL Force-Noise Calculator: Two Reproductions, One Unresolved Discrepancy",
-      "doi": "10.5281/zenodo.23606306",
+      "id": 24383179,
+      "title": "A Reproducibility Benchmark for a CSL Force-Noise Calculator: Two Reproductions and a LISA Pathfinder Discrepancy",
+      "doi": "10.5281/zenodo.24383179",
       "concept_doi": "10.5281/zenodo.23606305",
-      "publication_date": "2026-10-23",
-      "version": "0.1",
+      "publication_date": "2026-11-20",
+      "version": "0.2",
       "resource_type": "publication",
       "resource_subtype": "preprint",
       "group": "independent"
