@@ -378,12 +378,12 @@
       "group": "independent"
     },
     {
-      "id": 23489600,
+      "id": 25549444,
       "title": "Adversarial Multi-AI Falsification in Research Workflows: A Bounded Case Study of Scope Error, Verification Failure, and Human Adjudication",
-      "doi": "10.5281/zenodo.23489600",
+      "doi": "10.5281/zenodo.25549444",
       "concept_doi": "10.5281/zenodo.21617009",
-      "publication_date": "2026-10-19",
-      "version": "2.3",
+      "publication_date": "2026-12-22",
+      "version": "2.4",
       "resource_type": "publication",
       "resource_subtype": "preprint",
       "group": "independent"
@@ -433,12 +433,12 @@
       "group": "independent"
     },
     {
-      "id": 25298092,
+      "id": 25396558,
       "title": "Why the System of Eternity Is Built This Way: A design-rationale account, from a challenge to \"perfect is impossible\" to a system that can forget its founder",
-      "doi": "10.5281/zenodo.25298092",
+      "doi": "10.5281/zenodo.25396558",
       "concept_doi": "10.5281/zenodo.24576899",
-      "publication_date": "2026-12-16",
-      "version": "0.8.7",
+      "publication_date": "2026-12-18",
+      "version": "0.8.8",
       "resource_type": "publication",
       "resource_subtype": "workingpaper",
       "group": "soe-rationale"
