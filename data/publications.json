@@ -125,12 +125,12 @@
       "group": "evidence"
     },
     {
-      "id": 23408400,
+      "id": 25582888,
       "title": "Propagation and Persistence in Governance Network Simulations",
-      "doi": "10.5281/zenodo.23408400",
+      "doi": "10.5281/zenodo.25582888",
       "concept_doi": "10.5281/zenodo.19656497",
-      "publication_date": "2026-10-15",
-      "version": "7",
+      "publication_date": "2026-12-23",
+      "version": "8",
       "resource_type": "publication",
       "resource_subtype": "preprint",
       "group": "evidence"
@@ -147,23 +147,23 @@
       "group": "evidence"
     },
     {
-      "id": 23408336,
+      "id": 25582863,
       "title": "Regime-Dependent Stability in Trust-Mediated Governance Networks: Control Masking and Pathway-Dependent Responses",
-      "doi": "10.5281/zenodo.23408336",
+      "doi": "10.5281/zenodo.25582863",
       "concept_doi": "10.5281/zenodo.19742278",
-      "publication_date": "2026-10-15",
-      "version": null,
+      "publication_date": "2026-12-23",
+      "version": "December 2026 revised report",
       "resource_type": "publication",
       "resource_subtype": "preprint",
       "group": "evidence"
     },
     {
-      "id": 23438217,
+      "id": 25582843,
       "title": "Structural Failure Modes in Civilizational Systems: Five Conditional Pathways, Partial Indicators, and a Research Agenda",
-      "doi": "10.5281/zenodo.23438217",
+      "doi": "10.5281/zenodo.25582843",
       "concept_doi": "10.5281/zenodo.20054610",
-      "publication_date": "2026-10-17",
-      "version": "Conceptual revision R2",
+      "publication_date": "2026-12-23",
+      "version": "Conceptual revision R3",
       "resource_type": "publication",
       "resource_subtype": "workingpaper",
       "group": "evidence"
@@ -301,23 +301,23 @@
       "group": "independent"
     },
     {
-      "id": 23384114,
+      "id": 25582790,
       "title": "The Cost Creation System: Opportunity Redirection, Persistent Contestability, and the Long-Horizon Constraint of Predatory Behavior",
-      "doi": "10.5281/zenodo.23384114",
+      "doi": "10.5281/zenodo.25582790",
       "concept_doi": "10.5281/zenodo.21249622",
-      "publication_date": "2026-10-15",
-      "version": "October 2026 revised edition",
+      "publication_date": "2026-12-23",
+      "version": "December 2026 revised edition",
       "resource_type": "publication",
       "resource_subtype": "preprint",
       "group": "independent"
     },
     {
-      "id": 23355702,
+      "id": 25582810,
       "title": "Morality and Justice as Optimization within Value Systems",
-      "doi": "10.5281/zenodo.23355702",
+      "doi": "10.5281/zenodo.25582810",
       "concept_doi": "10.5281/zenodo.19744182",
-      "publication_date": "2026-10-13",
-      "version": "2026-10 revised edition",
+      "publication_date": "2026-12-23",
+      "version": "December 2026 revised edition",
       "resource_type": "publication",
       "resource_subtype": "preprint",
       "group": "independent"
