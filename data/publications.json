@@ -37,23 +37,23 @@
       "group": "current"
     },
     {
-      "id": 23374974,
+      "id": 25386099,
       "title": "The Trinity Framework of Cognitive Systems: A Structured Critical Thinking Architecture for Complex Adaptive Systems",
-      "doi": "10.5281/zenodo.23374974",
+      "doi": "10.5281/zenodo.25386099",
       "concept_doi": "10.5281/zenodo.19743993",
-      "publication_date": "2026-10-14",
-      "version": "6.4",
+      "publication_date": "2026-12-18",
+      "version": "December 2026 R3",
       "resource_type": "publication",
       "resource_subtype": "preprint",
       "group": "cognitive"
     },
     {
-      "id": 23447541,
+      "id": 25386215,
       "title": "Level Ascension: A Proposed Cognitive-Structural Heuristic, an Application Protocol in Two Modes, and Five Retrospective Case Audits",
-      "doi": "10.5281/zenodo.23447541",
+      "doi": "10.5281/zenodo.25386215",
       "concept_doi": "10.5281/zenodo.20012091",
-      "publication_date": "2026-10-18",
-      "version": "2.4",
+      "publication_date": "2026-12-18",
+      "version": "2.5",
       "resource_type": "publication",
       "resource_subtype": "preprint",
       "group": "cognitive"
@@ -279,12 +279,12 @@
       "group": "independent"
     },
     {
-      "id": 21911915,
+      "id": 25386216,
       "title": "Control Capacity Can Convert Failure into Effort: Endpoint-Dependent Attenuation in a Simulated Governance Control Loop",
-      "doi": "10.5281/zenodo.21911915",
+      "doi": "10.5281/zenodo.25386216",
       "concept_doi": "10.5281/zenodo.21911914",
-      "publication_date": "2026-08-12",
-      "version": "MB-R9",
+      "publication_date": "2026-12-18",
+      "version": "December 2026 R3",
       "resource_type": "publication",
       "resource_subtype": "preprint",
       "group": "independent"
