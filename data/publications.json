@@ -59,12 +59,12 @@
       "group": "cognitive"
     },
     {
-      "id": 23405729,
+      "id": 25581964,
       "title": "The Domain of Non-Existence: A Conceptual Framework for Structured Discovery and Impossible-First Reasoning",
-      "doi": "10.5281/zenodo.23405729",
+      "doi": "10.5281/zenodo.25581964",
       "concept_doi": "10.5281/zenodo.19742664",
-      "publication_date": "2026-10-15",
-      "version": "3.3",
+      "publication_date": "2026-12-23",
+      "version": "3.4",
       "resource_type": "publication",
       "resource_subtype": "preprint",
       "group": "cognitive"
@@ -213,12 +213,12 @@
       "group": "evidence"
     },
     {
-      "id": 23408384,
+      "id": 25581943,
       "title": "Dynamic Governance Stability Architecture: A Simulation-Constrained Model of Trust, Disturbance, and Topology",
-      "doi": "10.5281/zenodo.23408384",
+      "doi": "10.5281/zenodo.25581943",
       "concept_doi": "10.5281/zenodo.20078262",
-      "publication_date": "2026-10-15",
-      "version": null,
+      "publication_date": "2026-12-23",
+      "version": "December 2026 revision",
       "resource_type": "publication",
       "resource_subtype": "preprint",
       "group": "evidence"
@@ -323,12 +323,12 @@
       "group": "independent"
     },
     {
-      "id": 23355802,
+      "id": 25582004,
       "title": "A Structural Morality Model: Value Optimization, Compromise, and the Non-Terminal Moral System",
-      "doi": "10.5281/zenodo.23355802",
+      "doi": "10.5281/zenodo.25582004",
       "concept_doi": "10.5281/zenodo.20218365",
-      "publication_date": "2026-10-13",
-      "version": "0.5",
+      "publication_date": "2026-12-23",
+      "version": "0.6",
       "resource_type": "publication",
       "resource_subtype": "workingpaper",
       "group": "independent"
@@ -389,12 +389,12 @@
       "group": "independent"
     },
     {
-      "id": 23384082,
+      "id": 25581984,
       "title": "Acceleration-Capacity Gap Model (ACGM): A Structural Framework for Civilizational Stability in the AI Era",
-      "doi": "10.5281/zenodo.23384082",
+      "doi": "10.5281/zenodo.25581984",
       "concept_doi": "10.5281/zenodo.20054577",
-      "publication_date": "2026-10-15",
-      "version": "October 2026 revised edition",
+      "publication_date": "2026-12-23",
+      "version": "December 2026 revised edition",
       "resource_type": "publication",
       "resource_subtype": "workingpaper",
       "group": "independent"
